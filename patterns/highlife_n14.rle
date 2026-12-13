@@ -1,0 +1,17 @@
+#C Still life with 100 cells in a 14x14 box, rule B36/S23
+#C Found by still2.c (frontier DP with backtracking)
+x = 14, y = 14, rule = B36/S23
+2ob2ob2ob2ob2o$
+2ob2ob2ob2ob2o$
+$
+2ob4ob3ob2o$
+2obo2b2o2bob2o$
+4bo4bo$
+4ob4ob4o$
+o2bobo2bobo2bo$
+2bo2bo2bo3bo$
+ob2o2b3obob2o$
+2o2b2o3b2obo$
+3bo3bo5bo$
+2obob2ob4obo$
+2ob2obobo2b2o!

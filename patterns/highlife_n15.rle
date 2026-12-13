@@ -1,0 +1,18 @@
+#C Still life with 116 cells in a 15x15 box, rule B36/S23
+#C Found by still2.c (frontier DP with backtracking)
+x = 15, y = 15, rule = B36/S23
+2ob2obobob2ob2o$
+2obob2ob2obob2o$
+3bo3bo3bo$
+3ob3o2b2ob3o$
+o2bo3b2o2bo2bo$
+bobob2o2bobobo$
+2o2bobob2obob2o$
+2bobo3bo2bo$
+2obob3o2bob3o$
+bobobo2b2obo2bo$
+o2bo2bobo2bobo$
+3ob3obob2ob2o$
+3bo5bo$
+2obob3obob4o$
+2ob2obob2obo2bo!

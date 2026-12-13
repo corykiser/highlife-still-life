@@ -1,0 +1,6 @@
+#C Still life with 5 cells in a 3x3 box, rule B36/S23
+#C Found by still2.c (frontier DP with backtracking)
+x = 3, y = 3, rule = B36/S23
+2o$
+obo$
+bo!
