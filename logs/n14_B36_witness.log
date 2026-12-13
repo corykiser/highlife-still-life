@@ -1,0 +1,38 @@
+row 1/16 done, 0.7s
+row 2/16 done, 1.3s
+row 3/16 done, 2.0s
+row 4/16 done, 2.9s
+row 5/16 done, 4.4s
+row 6/16 done, 6.3s
+row 7/16 done, 8.1s
+row 8/16 done, 10.0s
+row 9/16 done, 11.9s
+row 10/16 done, 13.7s
+row 11/16 done, 15.6s
+row 12/16 done, 17.5s
+row 13/16 done, 19.4s
+row 14/16 done, 21.2s
+row 15/16 done, 21.9s
+row 16/16 done, 22.5s
+n=14 B36/S23 max=100
+forward pass 22.8s, 10 threads, table 1.00 GiB
+backtracked row 15, 27.0s
+backtracked row 14, 32.0s
+backtracked row 13, 44.8s
+backtracked row 12, 57.7s
+backtracked row 11, 70.3s
+backtracked row 10, 83.2s
+backtracked row 9, 95.4s
+backtracked row 8, 108.0s
+backtracked row 7, 120.7s
+backtracked row 6, 133.8s
+backtracked row 5, 146.9s
+backtracked row 4, 156.6s
+backtracked row 3, 162.4s
+backtracked row 2, 167.1s
+backtracked row 1, 171.5s
+backtracked row 0, 175.9s
+wrote patterns/highlife_n14.rle, total 175.9s
+real 175.92
+user 1222.63
+sys 21.75

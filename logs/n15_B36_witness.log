@@ -1,0 +1,55 @@
+row 1/17 done, 4.5s
+row 2/17 done, 8.3s
+row 3/17 done, 13.1s
+row 4/17 done, 19.2s
+row 5/17 done, 27.8s
+row 6/17 done, 38.5s
+row 7/17 done, 49.1s
+row 8/17 done, 60.5s
+row 9/17 done, 70.9s
+row 10/17 done, 81.8s
+row 11/17 done, 91.8s
+row 12/17 done, 102.3s
+row 13/17 done, 112.4s
+row 14/17 done, 122.6s
+row 15/17 done, 133.4s
+row 16/17 done, 139.3s
+row 17/17 done, 144.8s
+n=15 B36/S23 max=116
+forward pass 146.3s, 10 threads, table 4.00 GiB
+backtracked row 16, 191.9s
+backtracked row 15, 246.5s
+backtracked row 14, 339.7s
+backtracked row 13, 431.1s
+backtracked row 12, 522.7s
+backtracked row 11, 618.4s
+backtracked row 10, 709.9s
+backtracked row 9, 805.2s
+backtracked row 8, 905.2s
+backtracked row 7, 1016.8s
+backtracked row 6, 1118.8s
+backtracked row 5, 1212.0s
+backtracked row 4, 1271.9s
+backtracked row 3, 1313.7s
+backtracked row 2, 1350.5s
+backtracked row 1, 1387.6s
+backtracked row 0, 1422.5s
+wrote patterns/highlife_n15.rle, total 1422.5s
+     1422.55 real      7163.25 user      1265.07 sys
+          4296179712  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+           330660410  page reclaims
+                  73  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                5849  voluntary context switches
+            29875794  involuntary context switches
+     103683021235555  instructions retired
+      22722371801046  cycles elapsed
+          4298296632  peak memory footprint

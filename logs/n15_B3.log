@@ -1,0 +1,37 @@
+row 1/17 done, 2.6s
+row 2/17 done, 4.7s
+row 3/17 done, 6.9s
+row 4/17 done, 10.4s
+row 5/17 done, 16.2s
+row 6/17 done, 29.8s
+row 7/17 done, 40.1s
+row 8/17 done, 49.8s
+row 9/17 done, 58.9s
+row 10/17 done, 68.3s
+row 11/17 done, 77.5s
+row 12/17 done, 87.4s
+row 13/17 done, 96.7s
+row 14/17 done, 105.8s
+row 15/17 done, 115.0s
+row 16/17 done, 118.3s
+row 17/17 done, 121.0s
+n=15 B3/S23 max=119
+forward pass 122.3s, 10 threads, table 4.00 GiB
+      122.32 real       832.20 user        65.95 sys
+          4296163328  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            16948664  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  11  voluntary context switches
+             2226279  involuntary context switches
+      13536955054582  instructions retired
+       2718591065552  cycles elapsed
+          4298280248  peak memory footprint
