@@ -33,15 +33,29 @@ n = 2, 4..8 and 10..13 the two rules give the same value.
 
 - This is a computation, not a proof in closed form, and it has not been
   independently reviewed.
-- Novelty is unknown. Two web searches did not turn up a table of finite-box
-  values for HighLife. Related prior work: R. Bosch, "Maximum density stable
-  patterns in variants of Conway's game of Life", Operations Research Letters
-  (2000), which treats infinite patterns in HighLife and may include small
-  finite cases. The Life column is OEIS A055397.
 - Patterns achieving the HighLife optimum are included for n = 3, 9, 14 and 15
   only (see `patterns/`). For the other sizes only the count was computed. Each
   pattern is one optimum chosen by the backtracking; optima are not unique.
 - n = 16 and above were not computed: the table alone would need 16 GiB or more.
+
+## Prior work
+
+Earlier computations reported by confocaloid (January 2025) and roee.s (May 2026)
+in the [ConwayLife HighLife thread](https://conwaylife.com/forums/viewtopic.php?start=200&t=2332)
+address the same finite-square problem. The integer-programming results agree with
+our frontier dynamic program for n = 13–15. The published patterns for n = 16
+and 17 contain 132 and 148 live cells, respectively; their stability has been
+independently verified, but their optimality has not been independently
+established here. Our n = 14 and 15 witnesses are distinct from the corresponding
+published patterns under translations, rotations, and reflections. This
+repository provides an independent computational reproduction using a different
+algorithm, rather than claiming discovery of the finite-square maxima.
+
+Related prior work: R. Bosch, [“Maximum density stable patterns in variants of
+Conway's game of Life”](https://digitalcommons.oberlin.edu/faculty_schol/2378/),
+Operations Research Letters (2000), which treats infinite patterns in HighLife
+and may include small finite cases. The Life column is
+[OEIS A055397](https://oeis.org/A055397).
 
 ## Method
 
